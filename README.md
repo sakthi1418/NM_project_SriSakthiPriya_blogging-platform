@@ -41,4 +41,4 @@ Deployed the platform for testing and demonstration.
 
 The Blogging Platform serves as an interactive system where multiple users can share knowledge, express opinions, and engage in discussions. It demonstrates concepts of network communication, data handling, and web application development in a structured manner.
 
-# NM_project_SriSakthiPriya_blogging-platform
+
